@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "restrecon"
+name = "rustrecon"
 version = "0.1.0"
